@@ -103,11 +103,11 @@ body[dir="rtl"] .brand{letter-spacing:0}
 .offer p:last-child{margin-bottom:0}
 .location-grid{grid-template-columns:1fr}
 @media(max-width:520px){.hero-social{gap:6px}.hero-social a{padding:5px 8px;font-size:11px}}
-.hero-social{direction:ltr;justify-content:flex-start;gap:10px}
+.hero-social{direction:ltr;justify-content:flex-end;gap:10px}
 .hero-social a{width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%}
 .hero-social svg{width:22px;height:22px}
-@media(max-width:800px){.hero-social{position:absolute;top:18px;left:calc(14px + env(safe-area-inset-left,0px));width:auto;max-width:none;margin:0;flex-direction:column;flex-wrap:nowrap}}
-@media(max-width:360px){.hero-social{left:10px;gap:8px}.hero-social a{width:40px;height:40px}.hero-social svg{width:20px;height:20px}}
+@media(max-width:800px){.hero-social{position:absolute;top:18px;left:auto;right:calc(14px + env(safe-area-inset-right,0px));width:auto;max-width:none;margin:0;flex-direction:column;flex-wrap:nowrap}}
+@media(max-width:360px){.hero-social{right:calc(10px + env(safe-area-inset-right,0px));gap:8px}.hero-social a{width:40px;height:40px}.hero-social svg{width:20px;height:20px}}
 .offer h3.tag{display:inline-block;margin:0 0 14px;padding:6px 18px;border-radius:999px;background:#dff1fd;color:#123B59;font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;cursor:default}
 body[dir="rtl"] .offer h3.tag{letter-spacing:0}
 .offer h4{margin:0 0 8px;font-size:24px;line-height:1.3}
