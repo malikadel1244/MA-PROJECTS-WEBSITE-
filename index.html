@@ -58,6 +58,8 @@ header{top:env(safe-area-inset-top,0px)}
 html{scroll-padding-top:calc(90px + env(safe-area-inset-top,0px))}
 :focus-visible{outline:3px solid #5bb1df;outline-offset:3px}
 .foot-brand{direction:ltr}
+.stats-grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:600px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:16px 0}}
 #pick{border:0;border-radius:20px;padding:22px;width:min(360px,calc(100% - 32px));background:var(--surface);color:var(--ink);text-align:center}
 #pick::backdrop{background:#001b2dcc}
 #pickList{display:grid;gap:10px}
@@ -113,12 +115,13 @@ body[dir="rtl"] .brand{letter-spacing:0}
  </div>
 </section>
 <div class="stats"><div class="wrap stats-grid">
- <div class="stat"><strong dir="ltr">7–12</strong><span id="s1">AGE GROUP</span></div>
+ <div class="stat"><strong dir="ltr">7–12</strong><span id="s1">MAIN TEAM</span></div>
+ <div class="stat"><strong dir="ltr">13–OPEN</strong><span id="s4">SENIOR TEAM</span></div>
  <div class="stat"><strong>SWIM</strong><span id="s2">COMPETITIVE TRAINING</span></div>
  <div class="stat"><strong>DRYLAND</strong><span id="s3">COMPLETE PHYSICAL PREPARATION</span></div>
 </div></div>
 <section id="about"><div class="wrap about-grid">
- <div class="section-head"><div class="kicker" id="aboutKicker">WHO WE ARE</div><h2 id="aboutTitle">We build more than swimming skills.</h2><p id="aboutDesc">MA Projects is a swimming team based at the Engineers Syndicate in Ismailia, Egypt, focused on developing young athletes aged 7 to 12.</p></div>
+ <div class="section-head"><div class="kicker" id="aboutKicker">WHO WE ARE</div><h2 id="aboutTitle">We build more than swimming skills.</h2><p id="aboutDesc">MA Projects is a swimming team based at the Engineers Syndicate in Ismailia, Egypt, focused on developing athletes: a main team for ages 7 to 12 and a senior team from 13 to open.</p></div>
  <div class="about-panel"><div class="quote" id="aboutQuote">“We don't just teach swimming. <em>We build champions.</em>”</div></div>
  <div class="about-copy"><p id="aboutCopy">We see every swimmer as a project with potential. Our approach brings together swimming practice and complete dryland training, while encouraging discipline, confidence, teamwork and a positive attitude.</p><span class="pill" id="p1"></span><span class="pill" id="p2"></span><span class="pill" id="p3"></span></div>
  <div class="about-copy"><h3 id="mindTitle" style="color:#123B59;margin:0 0 8px">The MA mindset</h3><p id="mindDesc">Progress is built through consistency, learning and effort. Every session is a step in the athlete's journey.</p></div>
@@ -156,13 +159,13 @@ body[dir="rtl"] .brand{letter-spacing:0}
  let dark=saved!=='light';
  const data={
  en:{
-s1:'AGE GROUP',s2:'COMPETITIVE TRAINING',s3:'COMPLETE PHYSICAL PREPARATION',mindTitle:'The MA mindset',mindDesc:'We push swimmers to go faster, focus on the details and show them videos to learn from.',p1:'Ismailia, Egypt',p2:'Ages 7–12',p3:'Swimming + Dryland',v1:'Discipline',v2:'Confidence',v3:'Commitment',v4:'Teamwork',v5:'Excellence',opKicker:'YOUR OPINION',opTitle:'Tell us what you think.',opDesc:'Parents and swimmers, your feedback helps us improve.',opCta:'Send your feedback',
+s1:'MAIN TEAM',s4:'SENIOR TEAM',s2:'COMPETITIVE TRAINING',s3:'COMPLETE PHYSICAL PREPARATION',mindTitle:'The MA mindset',mindDesc:'We push swimmers to go faster, focus on the details and show them videos to learn from.',p1:'Ismailia, Egypt',p2:'Main 7–12 | Senior 13–Open',p3:'Swimming + Dryland',v1:'Discipline',v2:'Confidence',v3:'Commitment',v4:'Teamwork',v5:'Excellence',opKicker:'YOUR OPINION',opTitle:'Tell us what you think.',opDesc:'Parents and swimmers, your feedback helps us improve.',opCta:'Send your feedback',
  navAbout:'About',navTraining:'Training',navVision:'Our Vision',navContact:'Contact',navCta:'JOIN OUR TEAM ↗',
  heroEyebrow:'SWIMMING • DEVELOPMENT • EXCELLENCE',heroTitle:'Building<br><span>Champions.</span><br>Creating Futures.',
  heroDesc:'More than swimming. A journey of discipline, confidence, commitment and athletic development for the next generation.',
  heroDiscover:'Discover MA Projects',heroContact:'Contact Us ↗',
  aboutKicker:'WHO WE ARE',aboutTitle:'We build more than swimming skills.',
- aboutDesc:'MA Projects is a swimming team based at the Engineers Syndicate in Ismailia, Egypt, focused on developing young athletes aged 7 to 12.',
+ aboutDesc:'MA Projects is a swimming team based at the Engineers Syndicate in Ismailia, Egypt, focused on developing athletes: a main team for ages 7 to 12 and a senior team from 13 to open.',
  aboutQuote:'“We don\'t just teach swimming. <em>We build a complete project: a committed, successful person.</em>”',
  aboutCopy:'We see every swimmer as a project with potential. Our approach brings together swimming practice and complete dryland training, while encouraging discipline, confidence, teamwork and a positive attitude.',
  trainingKicker:'OUR TRAINING',trainingTitle:'Developing the complete athlete.',trainingDesc:'A balanced training approach combining pool work and physical preparation.',
@@ -174,18 +177,18 @@ s1:'AGE GROUP',s2:'COMPETITIVE TRAINING',s3:'COMPLETE PHYSICAL PREPARATION',mind
  card6Title:'Athlete Development',card6Desc:'Encouraging commitment, confidence, discipline and a team mindset.',
  visionKicker:'OUR PHILOSOPHY',visionTitle:'Strong character. Great potential.',visionDesc:'Our vision is to support young swimmers as they grow in sport and in life.',
  findKicker:'FIND US',locationTitle:'Training Location',locationDesc:'Engineers Syndicate<br>Ismailia, Egypt',
- nextKicker:'THE NEXT GENERATION',startTitle:'Join our team',startDesc:'Private coaching, joining the team (ages 7–12), or applying as a coach? Choose and send your details on WhatsApp.',mapBtn:'Open the map',timesBtn:'Times and details on WhatsApp',joinPrivate:'Private coaching',joinSwim:'Join the team',joinCoach:'Apply as a coach',
+ nextKicker:'THE NEXT GENERATION',startTitle:'Join our team',startDesc:'Private coaching, joining the team, or applying as a coach? Choose and send your details on WhatsApp.',mapBtn:'Open the map',timesBtn:'Times and details on WhatsApp',joinPrivate:'Private coaching',joinSwim:'Join the team',joinCoach:'Apply as a coach',
  startCta:'WhatsApp the Team ↗',contactKicker:'LET\'S CONNECT',contactTitle:'Connect with MA Projects.',
  contactDesc:'Follow the team\'s journey or reach out on WhatsApp.'
  },
  ar:{
-s1:'الفئة العمرية',s2:'تدريب تنافسي',s3:'إعداد بدني متكامل',mindTitle:'طريقة تفكيرنا',mindDesc:'بندفع السباح إنه يبقى أسرع، وبنركز على التفاصيل، وبنوريه فيديوهات يتعلم منها.',p1:'الإسماعيلية، مصر',p2:'من 7 إلى 12 سنة',p3:'سباحة + دراي لاند',v1:'الانضباط',v2:'الثقة',v3:'الالتزام',v4:'العمل الجماعي',v5:'التميز',opKicker:'رأيك',opTitle:'رأيك يهمنا.',opDesc:'أولياء الأمور والسباحين، رأيكم بيساعدنا نتطور.',opCta:'ابعت رأيك',
+s1:'الفريق الأساسي',s4:'الفريق الـ Senior',s2:'تدريب تنافسي',s3:'إعداد بدني متكامل',mindTitle:'طريقة تفكيرنا',mindDesc:'بندفع السباح إنه يبقى أسرع، وبنركز على التفاصيل، وبنوريه فيديوهات يتعلم منها.',p1:'الإسماعيلية، مصر',p2:'الأساسي 7–12 | Senior من 13 لـ Open',p3:'سباحة + دراي لاند',v1:'الانضباط',v2:'الثقة',v3:'الالتزام',v4:'العمل الجماعي',v5:'التميز',opKicker:'رأيك',opTitle:'رأيك يهمنا.',opDesc:'أولياء الأمور والسباحين، رأيكم بيساعدنا نتطور.',opCta:'ابعت رأيك',
  navAbout:'عن الفريق',navTraining:'التدريب',navVision:'رؤيتنا',navContact:'تواصل معنا',navCta:'انضم إلى فريقنا ↗',
  heroEyebrow:'سباحة • تطوير • تميز',heroTitle:'نبني<br><span>أبطالاً.</span><br>نصنع المستقبل.',
  heroDesc:'أكثر من مجرد سباحة. رحلة لبناء الانضباط والثقة والالتزام والتطور الرياضي للجيل القادم.',
  heroDiscover:'اكتشف MA Projects',heroContact:'تواصل معنا ↗',
  aboutKicker:'من نحن',aboutTitle:'نبني أكثر من مجرد مهارات سباحة.',
- aboutDesc:'MA Projects فريق سباحة مقره نقابة المهندسين بالإسماعيلية، يركز على تطوير السباحين الصغار من سن 7 إلى 12 سنة.',
+ aboutDesc:'MA Projects فريق سباحة مقره نقابة المهندسين بالإسماعيلية، يركز على تطوير السباحين: الفريق الأساسي من 7 لـ 12 سنة، وفريق الـ Senior من 13 سنة لـ Open.',
  aboutQuote:'«إحنا مش بنعلّم سباحة وبس. <em>إحنا بنبني مشروع كامل عبارة عن شخص ملتزم وناجح.</em>»',
  aboutCopy:'بنؤمن إن كل سباح مشروع بقدرات وإمكانيات كبيرة. بنجمع في تدريبنا بين السباحة والدراي لاند المتكامل، مع الاهتمام بالانضباط والثقة والعمل الجماعي والروح الإيجابية.',
  trainingKicker:'برامجنا التدريبية',trainingTitle:'إعداد الرياضي المتكامل.',trainingDesc:'منهج تدريبي متوازن يجمع بين التمرين في حمام السباحة والإعداد البدني.',
@@ -197,7 +200,7 @@ s1:'الفئة العمرية',s2:'تدريب تنافسي',s3:'إعداد بد�
  card6Title:'تطوير السباح',card6Desc:'تعزيز الالتزام والثقة والانضباط وروح الفريق.',
  visionKicker:'فلسفتنا',visionTitle:'شخصية قوية. وإمكانيات كبيرة.',visionDesc:'رؤيتنا هي دعم السباحين الصغار في تطورهم الرياضي والشخصي.',
  findKicker:'موقعنا',locationTitle:'مكان التدريب',locationDesc:'نقابة المهندسين<br>الإسماعيلية، مصر',
- nextKicker:'جيل المستقبل',startTitle:'انضم لفريقنا',startDesc:'عايز تمرين برايفت، ولا تنضم للفريق (من 7 لـ 12 سنة)، ولا تقدّم كمدرب؟ اختار وابعت بياناتك على واتساب.',mapBtn:'افتح الخريطة',timesBtn:'المواعيد والتفاصيل على واتساب',joinPrivate:'تمرين برايفت',joinSwim:'انضم للفريق',joinCoach:'قدّم كمدرب',
+ nextKicker:'جيل المستقبل',startTitle:'انضم لفريقنا',startDesc:'عايز تمرين برايفت، ولا تنضم للفريق، ولا تقدّم كمدرب؟ اختار وابعت بياناتك على واتساب.',mapBtn:'افتح الخريطة',timesBtn:'المواعيد والتفاصيل على واتساب',joinPrivate:'تمرين برايفت',joinSwim:'انضم للفريق',joinCoach:'قدّم كمدرب',
  startCta:'تواصل عبر واتساب ↗',contactKicker:'ابقَ على تواصل',contactTitle:'تواصل مع MA Projects.',
  contactDesc:'تابع رحلة الفريق أو تواصل معنا عبر واتساب.'
  }};
